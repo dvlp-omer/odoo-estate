@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Odoo local data: filestore, sessions, config, database dumps
+filestore/
+sessions/
+odoo.conf
+.odoorc
+*.dump
+*.sql
+*.sql.gz
+*.backup
+*.db
+*.sqlite3
+
+# Secrets
+.env
+.env.*
